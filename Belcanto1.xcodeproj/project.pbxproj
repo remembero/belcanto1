@@ -1,0 +1,452 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05D8D9E0B431A9914502BFDE /* Belcanto1App.swift in Sources */ = {isa = PBXBuildFile; fileRef = B39F4763B25A479BD4118A34 /* Belcanto1App.swift */; };
+		0D5116E21D9EF33866E35536 /* DayCellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F2109DE92A60BEB94216A8 /* DayCellView.swift */; };
+		175484CE648181483B5FCA7E /* TopicArchiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A66CAD07295CEB01380979A2 /* TopicArchiveView.swift */; };
+		1A3904952B410631254E0189 /* CalendarPagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B805051F3770E9059D629AFD /* CalendarPagerView.swift */; };
+		22387A229F12D2C956EA6A24 /* CalendarBook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 714BB1755F1D8CBED47578DA /* CalendarBook.swift */; };
+		22D33BFC4633A46299C211C5 /* ScheduleFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A0CDD361732D041EB8AE35A /* ScheduleFormView.swift */; };
+		2465E46AE2699DB42D5DBC86 /* ScheduleDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81C18536F0FCEF69A98D768 /* ScheduleDetailView.swift */; };
+		2D2CF43CCBCD1AEE48372B28 /* AIClientProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 201BBDC7833F31B577A62DB5 /* AIClientProtocol.swift */; };
+		3E3DE8092F02B25A0B40B2CF /* OpenAIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1499595094BA733FEC7A6A17 /* OpenAIClient.swift */; };
+		448B614053EA567E96F60486 /* DayEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06C3E5B634010A7FFC80AA86 /* DayEntry.swift */; };
+		4A3502C71FC035834C995CB1 /* ScheduleNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2270539F28F63F5C5A8F67AC /* ScheduleNote.swift */; };
+		5DEAABED101FA10589D905E0 /* AIClientConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F148C9825869168FF8CC4527 /* AIClientConfig.swift */; };
+		7CBE8584D97BA26067A5EDA5 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D7F1A0E1722130AC24B5658 /* ChatView.swift */; };
+		85297390BC23CCABEB34805D /* Schedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DCD74A9C190DAA6B8D28953 /* Schedule.swift */; };
+		8ECDB46F349A2E674E8518C0 /* DailyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4198E06432435A40A44EBEE /* DailyView.swift */; };
+		924DC7684FF90B96562CDEB4 /* Conversation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B2A883D1BFB022837BC12F6 /* Conversation.swift */; };
+		A8E2A6F42D55EB456191AE03 /* AddCalendarPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75B042CDEA7F11EB7DA23608 /* AddCalendarPage.swift */; };
+		C689A3D6CA2D0EAD2D65FFCB /* MessageBubbleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5381B61582A5650012AE269 /* MessageBubbleView.swift */; };
+		CB16E88DA312DA54B8F2BDE2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5E55BE8EE3319E660D44DE6 /* SettingsView.swift */; };
+		DC905BF9BB6CE4019683F9E3 /* MockAIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC24647B30FF9768DA6872EA /* MockAIClient.swift */; };
+		ECD2D23EBCF60EAB288A60EC /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8C37E8C28C82FB205783A04 /* Message.swift */; };
+		FCA51AE139F8BF024AD62964 /* MonthlyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79C114BD163F82164D0DE534 /* MonthlyView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06C3E5B634010A7FFC80AA86 /* DayEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayEntry.swift; sourceTree = "<group>"; };
+		1499595094BA733FEC7A6A17 /* OpenAIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIClient.swift; sourceTree = "<group>"; };
+		201BBDC7833F31B577A62DB5 /* AIClientProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIClientProtocol.swift; sourceTree = "<group>"; };
+		2270539F28F63F5C5A8F67AC /* ScheduleNote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleNote.swift; sourceTree = "<group>"; };
+		2D7F1A0E1722130AC24B5658 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		5A0CDD361732D041EB8AE35A /* ScheduleFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleFormView.swift; sourceTree = "<group>"; };
+		5B2A883D1BFB022837BC12F6 /* Conversation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conversation.swift; sourceTree = "<group>"; };
+		714BB1755F1D8CBED47578DA /* CalendarBook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarBook.swift; sourceTree = "<group>"; };
+		75B042CDEA7F11EB7DA23608 /* AddCalendarPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCalendarPage.swift; sourceTree = "<group>"; };
+		79C114BD163F82164D0DE534 /* MonthlyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthlyView.swift; sourceTree = "<group>"; };
+		9DCD74A9C190DAA6B8D28953 /* Schedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Schedule.swift; sourceTree = "<group>"; };
+		A66CAD07295CEB01380979A2 /* TopicArchiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopicArchiveView.swift; sourceTree = "<group>"; };
+		A8C37E8C28C82FB205783A04 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		A8EE56176C6B94AF67B02667 /* Belcanto1.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Belcanto1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9F2109DE92A60BEB94216A8 /* DayCellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayCellView.swift; sourceTree = "<group>"; };
+		AC24647B30FF9768DA6872EA /* MockAIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAIClient.swift; sourceTree = "<group>"; };
+		B39F4763B25A479BD4118A34 /* Belcanto1App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Belcanto1App.swift; sourceTree = "<group>"; };
+		B805051F3770E9059D629AFD /* CalendarPagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarPagerView.swift; sourceTree = "<group>"; };
+		D4198E06432435A40A44EBEE /* DailyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyView.swift; sourceTree = "<group>"; };
+		D5381B61582A5650012AE269 /* MessageBubbleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBubbleView.swift; sourceTree = "<group>"; };
+		D5E55BE8EE3319E660D44DE6 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		D81C18536F0FCEF69A98D768 /* ScheduleDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleDetailView.swift; sourceTree = "<group>"; };
+		F148C9825869168FF8CC4527 /* AIClientConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIClientConfig.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0AE7E878407D791EFEE0466A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B39F4763B25A479BD4118A34 /* Belcanto1App.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		376AD104AB8293B829D98152 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A8EE56176C6B94AF67B02667 /* Belcanto1.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		70779C8D13F3FAD086DB8182 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				CCB31A5D2154EB1670311137 /* Archive */,
+				BDD5684FCD6656F16C9E28EC /* Chat */,
+				F3BFBF82789B213A2956007D /* Daily */,
+				7F17B4FB6E692F6786EF5083 /* Monthly */,
+				C31905926283D6A0CA15708A /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		7080A2F50868F28EFA67BEA2 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				EBAF1D3D93A7BC654E007B14 /* AI */,
+				832BB75525942CD2DBFDF0A7 /* Models */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		77F23E86509CF516E0DB4D6D = {
+			isa = PBXGroup;
+			children = (
+				AE31535C45F4496710EA27FB /* Belcanto1 */,
+				376AD104AB8293B829D98152 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7F17B4FB6E692F6786EF5083 /* Monthly */ = {
+			isa = PBXGroup;
+			children = (
+				75B042CDEA7F11EB7DA23608 /* AddCalendarPage.swift */,
+				B805051F3770E9059D629AFD /* CalendarPagerView.swift */,
+				A9F2109DE92A60BEB94216A8 /* DayCellView.swift */,
+				79C114BD163F82164D0DE534 /* MonthlyView.swift */,
+			);
+			path = Monthly;
+			sourceTree = "<group>";
+		};
+		832BB75525942CD2DBFDF0A7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				714BB1755F1D8CBED47578DA /* CalendarBook.swift */,
+				5B2A883D1BFB022837BC12F6 /* Conversation.swift */,
+				06C3E5B634010A7FFC80AA86 /* DayEntry.swift */,
+				A8C37E8C28C82FB205783A04 /* Message.swift */,
+				9DCD74A9C190DAA6B8D28953 /* Schedule.swift */,
+				2270539F28F63F5C5A8F67AC /* ScheduleNote.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AE31535C45F4496710EA27FB /* Belcanto1 */ = {
+			isa = PBXGroup;
+			children = (
+				0AE7E878407D791EFEE0466A /* App */,
+				7080A2F50868F28EFA67BEA2 /* Core */,
+				70779C8D13F3FAD086DB8182 /* Features */,
+			);
+			path = Belcanto1;
+			sourceTree = "<group>";
+		};
+		BDD5684FCD6656F16C9E28EC /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				2D7F1A0E1722130AC24B5658 /* ChatView.swift */,
+				D5381B61582A5650012AE269 /* MessageBubbleView.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		C31905926283D6A0CA15708A /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				D5E55BE8EE3319E660D44DE6 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		CCB31A5D2154EB1670311137 /* Archive */ = {
+			isa = PBXGroup;
+			children = (
+				A66CAD07295CEB01380979A2 /* TopicArchiveView.swift */,
+			);
+			path = Archive;
+			sourceTree = "<group>";
+		};
+		EBAF1D3D93A7BC654E007B14 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				F148C9825869168FF8CC4527 /* AIClientConfig.swift */,
+				201BBDC7833F31B577A62DB5 /* AIClientProtocol.swift */,
+				AC24647B30FF9768DA6872EA /* MockAIClient.swift */,
+				1499595094BA733FEC7A6A17 /* OpenAIClient.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		F3BFBF82789B213A2956007D /* Daily */ = {
+			isa = PBXGroup;
+			children = (
+				D4198E06432435A40A44EBEE /* DailyView.swift */,
+				D81C18536F0FCEF69A98D768 /* ScheduleDetailView.swift */,
+				5A0CDD361732D041EB8AE35A /* ScheduleFormView.swift */,
+			);
+			path = Daily;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5420452C17590C177BFFE1D3 /* Belcanto1 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 14A99854BB281C2E7CE8AE78 /* Build configuration list for PBXNativeTarget "Belcanto1" */;
+			buildPhases = (
+				0A04881C7F5E2450A8294064 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Belcanto1;
+			packageProductDependencies = (
+			);
+			productName = Belcanto1;
+			productReference = A8EE56176C6B94AF67B02667 /* Belcanto1.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C5FBC20048EDF12894B01382 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 965FFC0F188C31BC761C835D /* Build configuration list for PBXProject "Belcanto1" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 77F23E86509CF516E0DB4D6D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5420452C17590C177BFFE1D3 /* Belcanto1 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0A04881C7F5E2450A8294064 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5DEAABED101FA10589D905E0 /* AIClientConfig.swift in Sources */,
+				2D2CF43CCBCD1AEE48372B28 /* AIClientProtocol.swift in Sources */,
+				A8E2A6F42D55EB456191AE03 /* AddCalendarPage.swift in Sources */,
+				05D8D9E0B431A9914502BFDE /* Belcanto1App.swift in Sources */,
+				22387A229F12D2C956EA6A24 /* CalendarBook.swift in Sources */,
+				1A3904952B410631254E0189 /* CalendarPagerView.swift in Sources */,
+				7CBE8584D97BA26067A5EDA5 /* ChatView.swift in Sources */,
+				924DC7684FF90B96562CDEB4 /* Conversation.swift in Sources */,
+				8ECDB46F349A2E674E8518C0 /* DailyView.swift in Sources */,
+				0D5116E21D9EF33866E35536 /* DayCellView.swift in Sources */,
+				448B614053EA567E96F60486 /* DayEntry.swift in Sources */,
+				ECD2D23EBCF60EAB288A60EC /* Message.swift in Sources */,
+				C689A3D6CA2D0EAD2D65FFCB /* MessageBubbleView.swift in Sources */,
+				DC905BF9BB6CE4019683F9E3 /* MockAIClient.swift in Sources */,
+				FCA51AE139F8BF024AD62964 /* MonthlyView.swift in Sources */,
+				3E3DE8092F02B25A0B40B2CF /* OpenAIClient.swift in Sources */,
+				85297390BC23CCABEB34805D /* Schedule.swift in Sources */,
+				2465E46AE2699DB42D5DBC86 /* ScheduleDetailView.swift in Sources */,
+				22D33BFC4633A46299C211C5 /* ScheduleFormView.swift in Sources */,
+				4A3502C71FC035834C995CB1 /* ScheduleNote.swift in Sources */,
+				CB16E88DA312DA54B8F2BDE2 /* SettingsView.swift in Sources */,
+				175484CE648181483B5FCA7E /* TopicArchiveView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0191401FABCA27B5CA132578 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1CC7A0EA7228451849E8532F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.belcanto.Belcanto1;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		98D56A53C1A4D911B79B5385 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.belcanto.Belcanto1;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E39140372B4C26D664F3F0CF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		14A99854BB281C2E7CE8AE78 /* Build configuration list for PBXNativeTarget "Belcanto1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98D56A53C1A4D911B79B5385 /* Debug */,
+				1CC7A0EA7228451849E8532F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		965FFC0F188C31BC761C835D /* Build configuration list for PBXProject "Belcanto1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0191401FABCA27B5CA132578 /* Debug */,
+				E39140372B4C26D664F3F0CF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C5FBC20048EDF12894B01382 /* Project object */;
+}
